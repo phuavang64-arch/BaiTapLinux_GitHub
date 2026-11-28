@@ -1,0 +1,12 @@
+BAO CAO THONG KE SINH VIEN
+===========================
+Tep du lieu: data/sinhvien.txt
+So luong sinh vien:        6
+
+Danh sach sinh vien:
+SV01 Vang A Phua k4818-cntt1
+SV02 Nguyen Van A CNTT K47
+SV03 Tran Thi B CNTT K47
+SV04 Le Van C CNTT K48
+SV05 Pham Thi D CNTT K48
+SV06 Hoang Van E CNTT K49
