@@ -5,10 +5,10 @@
 - Mã sinh viên: 2400796
 - Lớp: k4818-cntt1
 - Học phần: Linux và lập trình mã nguồn mở
-## 2.Môi trường thực hành
--Hệ điều hành: Ubuntu
--Phiên bản: 26.04
--Git version: 2.53.0
+## 2. Môi trường thực hành
+- Hệ điều hành: Ubuntu
+- Phiên bản: 26.04
+- Git version: 2.53.0
 ## 3. Các lệnh Linux đã sử dụng
 - mkdir -p: tạo cấu trúc thư mục data, scripts, result
 - cat > file: tạo và ghi nội dung tệp sinhvien.txt, monhoc.txt
